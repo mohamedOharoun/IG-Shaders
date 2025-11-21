@@ -1,5 +1,8 @@
 # Tarea: Shader Generativo - "Plasma Psicodélico"
 
+## Autor
+Mohamed O. Haroun Zarkik
+
 **Opción escogida:** Desarrollo de un *shader* de fragmentos con patrones generativos (Tiny Code < 512 bytes).
 
 ## 1. Motivación
